@@ -1,4 +1,4 @@
-pages-themes/architect@v0.2.0
+
 # heading 1
 ## heading 2 
 *heading 3*
